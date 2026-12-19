@@ -66,6 +66,46 @@ export type PersonaObject = {
     definition: PersonaDefinition,
 }
 
+export type ExpectedPersonaKeywords = Record<PersonaKey, readonly string[]>;
+
+export const EXPECTED_PERSONA_KEYWORDS = {
+  "business_analyst" : ["market size", "tam", "sam", "som", "growth rate", "metrics", "analysis", "data", "quantitative", "market share"],
+  "market_researcher": ["competitive", "porter", "competitors", "market dynamics", "positioning", "barriers", "competitive advantage", "market structure"],
+  "strategic_consultant": ["risk", "strategy", "implementation", "roi", "recommendations", "strategic", "business rationale", "timeline", "metrics"]
+} as const satisfies ExpectedPersonaKeywords;
+
+export type BusinessFrameworks = readonly string[];
+
+export const BUSINESS_FRAMEWORKS = [
+    'tam',
+    'sam',
+    'som',
+    'porter',
+    'five forces',
+    'swot',
+    'pestle',
+    'roi',
+    'npv',
+    'irr',
+    'cagr',
+    'market share',
+    'competitive advantage',
+] as const satisfies BusinessFrameworks;
+
+export type StructureIndicators = readonly string[];
+
+export const STRUCTURE_INDICATORS = [
+    'first',
+    'second',
+    'third',
+    'additionally',
+    'furthermore',
+    'therefore',
+    'however',
+    'consequently',
+    'in conclusion',
+] as const satisfies StructureIndicators;
+
 export function isPersona(arg: unknown): arg is PersonaObject {
     return (
         typeof arg === "object" &&

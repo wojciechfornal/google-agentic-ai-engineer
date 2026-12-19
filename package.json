@@ -7,8 +7,9 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "oxlint src",
     "compile": "tsc -p tsconfig.json",
-    "personas-with-ai": "node src/role-based-prompting/personas-with-ai.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "exercise:personas-with-ai": "node src/role-based-prompting/personas-with-ai.ts",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "test:watch": "node --test --watch \"src/**/*.test.ts\""
   },
   "keywords": [],
   "author": "",
