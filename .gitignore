@@ -1,0 +1,50 @@
+# Dependencies & package manager
+node_modules/
+.pnpm-store/
+
+# Build & TypeScript
+dist/
+*.tsbuildinfo
+
+# Generated exercise outputs
+output/
+
+# Environment variables
+.env
+.env.*
+!.env-example
+!.env.example
+
+# Google Cloud & credentials
+.gcp/
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Google ADK local state & SQLite databases
+.adk/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs, caches & test coverage
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+coverage/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+allowBuilds:
+  '@google/genai': false
+  better-sqlite3: false
+  cpu-features: false
+  esbuild: false
+  protobufjs: false
+  ssh2: false

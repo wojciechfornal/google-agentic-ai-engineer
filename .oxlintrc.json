@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "import", "node"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "rules": {
+    "no-unused-vars": "warn"
+  },
+  "env": {
+    "node": true,
+    "es2026": true
+  },
+  "ignorePatterns": ["dist/", "node_modules/"]
+}
