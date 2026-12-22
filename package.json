@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit",
+    "coverage": "type-coverage --strict --detail --at-least 100",
     "lint": "oxlint src",
     "compile": "tsc -p tsconfig.json",
     "exercise:personas-with-ai": "node src/role-based-prompting/personas-with-ai.ts",
@@ -32,6 +33,7 @@
     "@google/adk-devtools": "^2.6.0",
     "@types/node": "^26.6.12",
     "oxlint": "^1.98.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "type-coverage": "2.29.7"
   }
 }
