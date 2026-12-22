@@ -33,7 +33,7 @@
     "@google/adk-devtools": "^2.6.0",
     "@types/node": "^26.6.12",
     "oxlint": "^1.98.0",
-    "typescript": "^7.0.2",
-    "type-coverage": "2.29.7"
+    "type-coverage": "2.29.7",
+    "typescript": "^7.1.2"
   }
 }
