@@ -5,7 +5,7 @@ import {
     PersonaAITester,
     type TestPersonaWithScenarioSuccess,
 } from './persona-ai-tester/persona-ai-tester.ts';
-import { scenarios, type Scenario } from './scenarios/index.ts';
+import { scenarios } from './scenarios/index.ts';
 
 const rootEnvPath = resolve(import.meta.dirname, '../../.env');
 const { error } = dotenv.config({ path: rootEnvPath });
@@ -33,7 +33,10 @@ const runPersonaAIDemonstration = async () => {
     console.log(`Use Enterprise: ${enterprise ? 'yes' : 'no'}`);
 
     const personaAITester = new PersonaAITester({ enterprise, projectId, location, model });
-    const testScenario = scenarios[0] as Scenario;
+    const testScenario = scenarios[0];
+    if (!testScenario) {
+        throw new Error('No test scenarios available.');
+    }
     const comparisonResults = await personaAITester.comparePersonas(testScenario);
 
     let bestPersona: TestPersonaWithScenarioSuccess | undefined;
